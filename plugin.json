@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "autointernship-chatgpt",
+  "version": "0.1.0",
+  "description": "Find internships, prepare truthful tailored applications, and track progress with ChatGPT or Codex.",
+  "author": {"name": "Krish Senthil"},
+  "repository": "https://github.com/krishs-23/AutoInternshipChatGPT",
+  "license": "MIT",
+  "keywords": ["internships", "applications", "resume", "tracker"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "AutoInternship for ChatGPT",
+        "shortDescription": "Find internships, prepare applications, track progress",
+        "defaultPrompt": ["Find internships that fit my profile.", "Prepare three applications for my review.", "Show my application statuses and next steps."]
+      }
+    }
+  }
+}

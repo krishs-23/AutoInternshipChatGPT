@@ -1,0 +1,4 @@
+interface:
+  display_name: "Internship Applications"
+  short_description: "Find internships and prepare truthful applications"
+  default_prompt: "Use $internship-application to find suitable internships and prepare three applications for review."

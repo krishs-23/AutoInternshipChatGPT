@@ -1,0 +1,4 @@
+interface:
+  display_name: "Internship Tracker"
+  short_description: "Track applications, deadlines and interview preparation"
+  default_prompt: "Use $internship-tracker to summarize my applications and next steps."

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Zips made for uploading the skills
+*.zip
+
+# Chrome Web Store upload files: the extension zip, screenshot and listing text
+/store-listing/
+
+# Local notes for Claude Code
+CLAUDE.md
+
+# Personal job-search files, in case you run a search from this folder
+/resume/
+/Applications/
+/transcript.pdf
+/jobs.txt
+/tracker.xlsx
+_old/
+
+# Extension profile backups hold your personal details, wherever they land
+# (profile.json from AutoInternship 1.1; applyfile-profile.json from when it was called Applyfile)
+profile.json
+applyfile-profile.json
+
+# Local environments and private application workspaces
+.venv/
+.env
+.env.*
+!.env.example
+job-search/
+private/
+*.xlsx
+*.pdf
+*.docx
+*.tex
+*.aux
+*.log
+*.out
